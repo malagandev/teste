@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+/*Cabeçalho */
+
+body{
+    background-color: #F5EFFF;
+    margin: 0px;
+
+}
+
+h2{
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    font-size: 2.5em;
+    color: white;
+   
+}
+
+header{
+background-color: #a5a2a2;
+
+
+}
+
+#titulo{
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    font-size: 2.5em;
+    color: white;
+   
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(128, 128, 128, 0.678);
+    
+    
+   
+}
+
+
+
+#insta{
+    width: 30px;
+}
+
+#whats{
+    width: 30px;
+}
+
+#email{
+    width: 30px;
+}
+
+/*Cabeçalho */
+
+/* Conteúdo principal */
+
+
+h4{
+ font-family: "Google Sans", sans-serif;
+ color: rgba(245, 245, 16, 0.808);
+ font-size: 1.2em;
+ text-align: center;
+}
+
+#caracteristicas1{
+ border: 4px solid black;
+  border-radius: 8px;
+width: 350px;
+height: 250px;
+background: white;
+}
+
+
+
+
+li{
+    font-family: "Inter", sans-serif;
+    margin-bottom: 10px;
+}
+
+#foto1{
+    border-radius: 8px;
+    width: 380px;
+    height: auto;
+    position: relative;
+    left: 400px;
+
+    bottom: 260px;
+}
+
+#brasil{
+    width: 25px;
+    height: 25px;
+    position: relative;
+    left: 202px;
+    bottom: 119px;
+}
+
+#clubes{
+ border: 4px solid black;
+  border-radius: 8px;
+width: 350px;
+height: 200px;
+background: white;
+position: relative;
+left: 890px;
+bottom: 730px;
+}
+
+#corinthans, #ecus, #veloclube{
+    width: 30px;
+    height: 30px;
+}
+
+#corinthans{
+    position: relative;
+    bottom: 93px;
+    left: 185px;
+}
+
+#ecus{
+    position: relative;
+    bottom: 60px;
+    left: 115px;
+}
+
+
+#veloclube{
+    position: relative;
+    bottom: 30px;
+    left: 125px;
+}
+
+#historia{
+    background-color: #a5a2a2;
+    position: relative;
+    bottom: 450px;
+}
+
+.texto{
+    background: white;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.5em;
+    text-indent: 20px;
+    text-align: justify;
+}
+
+
+
+/* Conteúdo principal */
+
+
+
+@media (max-width: 768px){
+
+#caracteristicas1{
+ border: 4px solid black;
+  border-radius: 8px;
+/*width: 340px;*/
+width: 100%;
+height: 300px;
+background: white;
+margin-bottom: 10px;
+}
+
+#foto1{
+    width: 100%;
+    position: relative;
+    left: 0px;
+     bottom: 0px;
+     margin-top: 10px;
+}
+
+
+#clubes{
+ border: 4px solid black;
+  border-radius: 8px;
+width: 350px;
+height: 200px;
+background: white;
+position: relative;
+bottom: 0px;
+left: 0px;
+}
+
+#historia{
+    background-color: #a5a2a2;
+    position: relative;
+    bottom: 30px;
+}
+
+}
